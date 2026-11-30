@@ -1407,6 +1407,13 @@
       "computedHash": "2cefe479a595e0bdaaeae6a23c297992ac133c1dfd49dd64b01b3e28eee591f0",
       "installMode": "copy"
     },
+    "reverse-engineer-anything": {
+      "source": "morluto/rea",
+      "commit": "a4d89b9eb10212c17ed51c65b433538d281c4dd7",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/reverse-engineer-anything/SKILL.md",
+      "computedHash": "024c94d598b8d02906324adb7b3ab58653776fae910543217700707fd714e0e4"
+    },
     "reverse-engineer-wifi-router": {
       "source": "Bodila51/reverse-engineer-Wi-Fi-router",
       "commit": "f643dd25b7577ffb17b2ddec7c2219bae5d24f5b",
